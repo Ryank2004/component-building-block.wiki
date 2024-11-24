@@ -11,3 +11,9 @@ Ik heb een dataflow gemaakt om beter te begrijpen wat ik straks moet gaan doen. 
 
 ### Keuzemenu
 <img width="401" alt="Screenshot 2024-11-20 at 15 17 57" src="https://github.com/user-attachments/assets/6f90de60-7880-4f44-b115-497c9e54f9d0">
+
+
+## Code en design review 22/11 Justus en Suus
+
+Ik heb hele goede feedback gekregen van Justus, zie hier de issue: https://github.com/Ryank2004/component-building-block/issues/9
+Nu ga ik dus eigenlijk weer verder aan het originele design. Ergens voel ik me stom, omdat ik nu veel werk voor niks heb gedaan en dat weinig heeft geleden. Gelukkig heb ik wel een paar dingen geleerd.

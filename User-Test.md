@@ -14,7 +14,7 @@ Je bent een dokter en wilt een webinar bekijken die gaat over het onderwerp long
 **Vader**
 
 Begreep waar het menu stond en hoe het gebruikt moest worden.
-Er kan altijd nog meer verduidelijkt worden, misschien gewoon "filtermenu" erbij zetten?
+Misschien nog een knopje met alles maken zodat je sneller doorhebt dat het een keuzemenu is.
 
 **Vriendin**
 
